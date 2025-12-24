@@ -12,6 +12,7 @@ const JoinRoom = () => {
     }
   return <>
     <div className='join-container'>
+        
         <h1>
             Welcome To Video Confrencing App
         </h1>
